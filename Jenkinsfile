@@ -6,14 +6,14 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Compiling Java program'
-                sh 'javac Hello.java'
+                bat 'javac Hello.java'
             }
         }
 
         stage('Deploy') {
             steps {
                 echo 'Running Java program'
-                sh 'java Hello'
+                bat 'java Hello'
             }
         }
 
